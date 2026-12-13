@@ -5,8 +5,7 @@ import { techStackCards } from '../../data/techStack';
 
 
 export default function AboutSection() {
-  // 'languages' open by default so the list demonstrates the statement + names immediately
-  const [openIds, setOpenIds] = useState(['languages']);
+  const [openIds, setOpenIds] = useState(['ai-agents']);
 
   const toggleItem = (id) => {
     setOpenIds((prev) => {

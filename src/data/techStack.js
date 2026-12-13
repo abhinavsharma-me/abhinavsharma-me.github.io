@@ -5,14 +5,14 @@ export const techStackCards = [
     icon: 'sparkles',
     title: 'AI & AGENT SYSTEMS',
     description: 'LangGraph and RAG are at the centre of my AI engineering work.',
-    tags: ['LangGraph*', 'Pydantic AI', 'RAG*', 'PyTorch*', 'Transformers', 'Langfuse', 'OpenTelemetry']
+    tags: ['LangGraph*', 'LangFuse', 'Pydantic AI', 'RAG*', 'PyTorch*', 'Transformers']
   },
   {
     id: 'workflows-data',
     icon: 'network',
     title: 'WORKFLOWS & DATA',
     description: 'PostgreSQL is my primary choice for application data and vector storage.',
-    tags: ['Temporal', 'Celery', 'Kafka', 'RabbitMQ', 'Redis', 'PostgreSQL (pgvector)*']
+    tags: ['Temporal', 'OpenTelemetry', 'Celery', 'Kafka', 'RabbitMQ', 'Redis', 'PostgreSQL (pgvector)*']
   },
   {
     id: 'app-engineering',

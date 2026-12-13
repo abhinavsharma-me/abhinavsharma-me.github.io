@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useLayoutEffect } from 'react';
 import Navbar from './components/layout/Navbar';
 import Footer from './components/layout/Footer';
 import SeoManager from './components/common/SeoManager';
@@ -56,6 +56,12 @@ export default function App() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [route, setRoute] = useState(parseCurrentRoute);
 
+  useLayoutEffect(() => {
+    if (route.type === 'notes') {
+      window.scrollTo({ top: 0, behavior: 'instant' });
+    }
+  }, [route]);
+
   // Synchronize browser history / popstate / hashchange
   useEffect(() => {
     const handleUrlChange = () => {
@@ -89,7 +95,6 @@ export default function App() {
   const navigateToNotes = () => {
     setRoute({ type: 'notes' });
     window.history.pushState({}, '', '/notes');
-    window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   const navigateToNote = (slug) => {
