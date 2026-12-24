@@ -55,8 +55,8 @@ export const openSourceProjects = [
   "repo": "ai-building-from-scratch",
   "stars": "",
   "description": "A hands-on knowledge base documenting the fundamentals of AI and machine learning through practical implementations, concepts, experiments, and step-by-step learning notes from scratch.",
-  "tags": ["AI Learning", "Machine Learning", "Research"],
-  "type": "Open Source Documentation",
+  "tags": ["AI Learning", "Research"],
+  "type": "Open Source",
   "url": "https://github.com/abhinavsharma-me/ai-building-from-scratch"
 }
 ];
