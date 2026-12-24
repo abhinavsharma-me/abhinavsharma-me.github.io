@@ -43,7 +43,7 @@ export const openSourceProjects = [
     id: 'agent-skills-hub',
     owner: 'agent-skills-hub',
     repo: 'agent-skills-hub',
-    stars: '105+',
+    stars: '150+',
     description: 'A platform to discover, install and manage skills across AI agents.',
     tags: ['AI Agents', 'Skills', 'Extensible'],
     type: 'Open Source',
